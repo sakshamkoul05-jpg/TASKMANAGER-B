@@ -65,11 +65,11 @@ Query params for paginated endpoints: `?page=1&limit=10`
 
 ## Things I'd add next
 
-- Unit tests (should have written them lol)
+- Unit tests 
 - Better error messaging on some edge cases
 - Docker setup for easier deployment
 - Refresh token rotation
 
 ---
 
-*Built for the Primetrade.ai intern assignment — June 2026*
+*BUILT AS AN ASSIGNMENT*
